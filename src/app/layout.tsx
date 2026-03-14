@@ -16,7 +16,7 @@ const geistMono = Geist_Mono({
 
 export const metadata: Metadata = {
   title: "E-Commerce Store",
-  description: "A modern e-commerce application with Redux",
+  description: "e-commerce application with Redux",
 };
 
 export default function RootLayout({
